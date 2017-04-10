@@ -10,4 +10,4 @@ Yabar is a modern and lightweight status bar that is intended to be used along w
 * Support for several environment variables to help button commands.
 * Multiple bars within the same session.
 
-See [Configuration](https://github.com/geommert/yabar/wiki/Configuration) on how to set up Yabar.
+See [Configuration](https://github.com/geommer/yabar/wiki/Configuration) on how to set up Yabar.
